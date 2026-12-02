@@ -5,8 +5,8 @@ set "Current day", add short notes). Keep it short.
 
 - **Plan in use:** 14-day plan (switch to the 7-day fast track in docs/PLAN.md if time
   is short; write it here)
-- **Deadline:** (not set yet: ask me and write it here)
-- **Current day:** Day 1
+- **Deadline:** 16 December 2026 (Day 1 was 2 December, so 14 days fit; no slack days)
+- **Current day:** Day 2
 - **Python:** 3.14.7 (64-bit), venv made with `py -3.14 -m venv .venv`
 - **Real Downloads in use?** No (test folder only until Day 11, after a backup)
 - **Reference code:** `C:\Projects\filetidy_reference` (unzipped filetidy_code.zip), if
@@ -14,7 +14,7 @@ set "Current day", add short notes). Keep it short.
 
 ## Days
 
-- [ ] Day 1: setup, check_setup.py, GitHub
+- [x] Day 1: setup, check_setup.py, GitHub
 - [ ] Day 2: config, utils, explore_files.py, test folder (real Downloads output saved)
 - [ ] Day 3: ready.py, watcher.py, watch_test.py, fake_download.py
 - [ ] Day 4: categories.py, mover.py, sort_once.py, 10 tests OK
@@ -32,3 +32,8 @@ set "Current day", add short notes). Keep it short.
 ## Notes
 
 (problems found, decisions, things that differ from the guide)
+
+- Day 1 (2 Dec): check_setup.py OK, Watching = ReadDirectoryChangesW. Repo on GitHub
+  (radipyasar/filetidy), commit f15cdf4. README says Python 3.14 / `py -3.14` instead
+  of the guide's 3.13 (only 3.14 is installed).
+- Reference code is one folder deeper: `C:\Projects\filetidy_reference\filetidy_code\dayNN`.
