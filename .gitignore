@@ -1,0 +1,15 @@
+# Python files that are made automatically
+__pycache__/
+*.pyc
+
+# The virtual environment (every PC makes its own)
+.venv/
+
+# Settings, the database and the test folder (made when the app runs)
+data/
+test_downloads/
+
+# PyInstaller output (only if you make an .exe)
+build/
+dist/
+*.spec
