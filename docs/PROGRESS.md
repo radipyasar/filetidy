@@ -9,7 +9,7 @@ set "Current day", add short notes). Keep it short.
 - **Current day:** Day 2
 - **Python:** 3.14.7 (64-bit), venv made with `py -3.14 -m venv .venv`
 - **Real Downloads in use?** No (test folder only until Day 11, after a backup)
-- **Reference code:** `C:\Projects\filetidy_reference` (unzipped filetidy_code.zip), if
+- **Reference code:** `C:\Projects\filetidy_code\dayNN` (unzipped filetidy_code.zip), if
   present
 
 ## Days
@@ -34,6 +34,7 @@ set "Current day", add short notes). Keep it short.
 (problems found, decisions, things that differ from the guide)
 
 - Day 1 (2 Dec): check_setup.py OK, Watching = ReadDirectoryChangesW. Repo on GitHub
-  (radipyasar/filetidy), commit f15cdf4. README says Python 3.14 / `py -3.14` instead
-  of the guide's 3.13 (only 3.14 is installed).
-- Reference code is one folder deeper: `C:\Projects\filetidy_reference\filetidy_code\dayNN`.
+  (radipyasar/filetidy), commit f15cdf4.
+- 2 Dec: the reference moved to `C:\Projects\filetidy_code` and is a newer version
+  (Python 3.14, `# ^` comments). requirements.txt, .gitignore, check_setup.py and the
+  two `__init__.py` files were copied from it again, so they match it exactly.

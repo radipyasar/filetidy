@@ -35,7 +35,7 @@ which day we are on and what is already done.
 - **Feature freeze after Day 10:** from Day 11 on, only fix bugs, test, and help with the
   report, slides and demo.
 - The code must stay the same as in the guide (the guide shows every file in full). If
-  the reference copy exists at `C:\Projects\filetidy_reference` (the unzipped
+  the reference copy exists at `C:\Projects\filetidy_code` (the unzipped
   `filetidy_code.zip`, one folder per day: day01 ... day10, day12), compare with it
   first when something breaks. Change the design only if I ask, and tell me when the
   code no longer matches the guide.
@@ -58,9 +58,9 @@ which day we are on and what is already done.
 
 ## Tech stack
 
-- **Python 3.14.7** on my laptop (Windows, 64-bit). The guide says 3.13, but 3.14 was
-  tested and works. Create the venv with `py -3.14 -m venv .venv`. Minimum is 3.11
-  (watchdog needs it).
+- **Python 3.14.7** on my laptop (Windows, 64-bit), and the guide uses 3.14 too.
+  Create the venv with `py -3.14 -m venv .venv`. Minimum is 3.11 (watchdog needs it).
+  Anaconda is also installed: if the prompt shows `(base)`, run `conda deactivate`.
 - Pinned in `requirements.txt` (do not change versions unless I ask):
   `PySide6-Essentials==6.12.0`, `watchdog==7.1.1`, `Send2Trash==2.2.0`,
   `psutil==7.2.2`, `pyqtgraph==0.14.0` (pyqtgraph installs numpy).
@@ -94,7 +94,12 @@ Always run commands **from the project folder**, never from inside `tools/` or `
 
 ## Code style
 
-- Max line length 88. Plain functions and small classes. Comments explain *why*.
+- Max line length 88. Plain functions and small classes.
+- **Comment style (important):** after each part of the code (a few lines that do one
+  thing) there is a comment that starts with `# ^` and explains, in simple words,
+  what the lines just above it do. Longer explanations continue on lines starting
+  with `#   `. Every file in the guide is written like this: keep this style in all
+  new or changed code, and never remove these comments.
 - Simple English in all user-facing text (labels, messages, errors).
 - Every file starts with a one-line docstring saying what it is.
 - Paths: always `os.path.join`, never hard-coded `\` or `/`. Compare paths with

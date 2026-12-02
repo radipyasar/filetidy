@@ -1,5 +1,12 @@
+# The libraries FileTidy needs. "==" pins the exact version, so every PC gets the same.
+# Install them with:  pip install -r requirements.txt
 PySide6-Essentials==6.12.0
+# ^ Qt for Python: the window, tabs, tables, threads (QThread) and the tray icon.
 watchdog==7.1.1
+# ^ Asks the OS to tell us when a file appears (ReadDirectoryChangesW / inotify).
 Send2Trash==2.2.0
+# ^ Sends files to the Recycle Bin instead of deleting them for good.
 psutil==7.2.2
+# ^ Gives information about the drives: file system, size and free space.
 pyqtgraph==0.14.0
+# ^ Draws the bar charts in the Stats tab (it installs numpy by itself).

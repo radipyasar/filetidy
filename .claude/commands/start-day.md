@@ -12,7 +12,7 @@ We are starting **Day $ARGUMENTS** of the FileTidy plan.
 3. Tell me in simple words, in a few bullet points: today's goal, the files we will
    make or change, and what "done" looks like.
 4. Then build it step by step, in the order of the plan. If
-   `C:\Projects\filetidy_reference\dayNN` exists (NN = the day with two digits), use it
+   `C:\Projects\filetidy_code\dayNN` exists (NN = the day with two digits), use it
    as the reference so the code matches the guide.
 5. After each file, explain the important lines briefly (I must explain them in my
    viva).

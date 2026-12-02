@@ -2,7 +2,7 @@
 
 Method: read the last line of the error (what), find "File ..., line N" in one of our
 files (where), compare that file with the same day's folder in
-`C:\Projects\filetidy_reference` (the unzipped filetidy_code.zip), then fix.
+`C:\Projects\filetidy_code` (the unzipped filetidy_code.zip), then fix.
 
 | Error message (or symptom) | Fix | Day |
 |---|---|---|

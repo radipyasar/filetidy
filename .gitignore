@@ -1,15 +1,19 @@
 # Python files that are made automatically
 __pycache__/
 *.pyc
+# ^ Python saves a compiled copy of each file here. Git does not need them.
 
 # The virtual environment (every PC makes its own)
 .venv/
+# ^ About 300 MB of libraries. Anyone can rebuild it with requirements.txt.
 
 # Settings, the database and the test folder (made when the app runs)
 data/
 test_downloads/
+# ^ These belong to your PC only: your settings, your log, your fake test files.
 
 # PyInstaller output (only if you make an .exe)
 build/
 dist/
 *.spec
+# ^ Made by "pyinstaller" on Day 14. They are big and can be made again.
